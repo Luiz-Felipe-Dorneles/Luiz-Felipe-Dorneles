@@ -1,16 +1,17 @@
-## Hi there 👋
+Olá! 👋
 
-<!--
-**Luiz-Felipe-Dorneles/Luiz-Felipe-Dorneles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Luiz Felipe Dorneles, estudante de Ciência da Computação e desenvolvedor.
 
-Here are some ideas to get you started:
+Gosto de criar projetos, aprender novas tecnologias e transformar ideias em aplicações funcionais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu foco principal está em desenvolvimento web, backend, bancos de dados, APIs e IoT. Trabalho principalmente com Python, JavaScript, HTML, MySQL, Flask e FastAPI.
+
+Já desenvolvi projetos envolvendo sistemas web, APIs, comunicação MQTT e integração com bancos de dados.
+
+Estou sempre aprendendo e construindo algo novo. 🚀
+
+Curiosidades
+💻 Estudante de Ciência da Computação
+🛠️ Gosto de transformar ideias em projetos
+📚 Sempre aprendendo novas tecnologias
+🎮 Tecnologia e jogos fazem parte dos meus interesses
